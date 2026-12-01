@@ -1,0 +1,6 @@
+{
+  "name": "الفارس — صالون حلاقة رجالي",
+  "description": "تطبيق حجز ومواعيد صالون الفارس للحلاقة الرجالية الفاخرة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
